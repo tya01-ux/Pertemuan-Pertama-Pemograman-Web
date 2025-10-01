@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Belajar HTML</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #dbe6f6, #c5796d);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+      font-weight: 700;
+    }
+    header h2 {
+      margin-top: 10px;
+      font-weight: 300;
+      font-size: 1.2em;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h3 {
+      color: #764ba2;
+      border-left: 6px solid #667eea;
+      padding-left: 12px;
+      margin-top: 40px;
+      font-size: 1.5em;
+      font-weight: 600;
+    }
+
+    p, li {
+      font-size: 1em;
+    }
+
+    /* Card */
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      margin: 25px 0;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    img {
+      border-radius: 12px;
+      margin: 12px 0;
+      max-width: 100%;
+      transition: transform 0.3s ease;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Tabel */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 14px 18px;
+      border: 1px solid #eaeaea;
+    }
+    th {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: left;
+    }
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+    tr:hover {
+      background: #e9f3ff;
+      transition: 0.3s;
+    }
+
+    /* Form */
+    form {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      max-width: 500px;
+      margin-top: 20px;
+    }
+    form label {
+      display: block;
+      margin: 14px 0 6px;
+      font-weight: bold;
+      color: #444;
+    }
+    form input[type="text"], 
+    form input[type="email"], 
+    form input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    form input:focus {
+      border-color: #764ba2;
+      outline: none;
+      box-shadow: 0 0 6px rgba(118,75,162,0.5);
+    }
+    form input[type="submit"] {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      border: none;
+      padding: 14px 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+    form input[type="submit"]:hover {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    /* Audio & Video */
+    audio, iframe {
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #764ba2, #667eea);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+      font-size: 0.9em;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Selamat Datang di Website Saya</h1>
+    <h2>Belajar HTML itu Asik dan Seru!</h2>
+  </header>
+
+  <!-- Konten -->
+  <main>
+    <div class="card">
+      <p>Halo, nama saya <b>Tiya</b>. Saya sedang <i>belajar HTML</i> untuk membuat website pertama saya.</p>
+      <p>HTML adalah bahasa dasar yang <mark>penting</mark> untuk membuat web.</p>
+      <p>Kunjungi <a href="https://wikipedia.org" target="_blank">Wikipedia</a> untuk belajar lebih banyak.</p>
+    </div>
+
+    <div class="card">
+      <h3>Contoh Gambar</h3>
+      <img src="https://images.icon-icons.com/2699/PNG/512/wikipedia_logo_icon_169796.png" alt="Contoh gambar" width="400">
+    </div>
+
+    <div class="card">
+      <h3>Kegiatan Sehari-hari</h3>
+      <ol>
+        <li>Bangun tidur <br>
+          <img src="https://res.cloudinary.com/dk0z4ums3/image/upload/v1626060676/attached_image/susah-bangun-tidur-coba-dulu-tips-ini.jpg" width="400">
+        </li>
+        <li>Kuliah<br>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7G8j9dfBspeaZCW59ZiRIAHVClugniMkxVg&s" width="400">
+        </li>
+        <li>Belajar HTML <br>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRShoookZMDPoJzf5IhaVuYkarjMLfbEGTtEQ&s" width="400" height="200">
+        </li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>Buah Favorit</h3>
+      <ul>
+        <li>Durian<br>
+          <img src="https://www.chubb.com/content/dam/chubb-sites/chubb-com/id-id/lei-new-assets/images/article/manfaat-durian-featured.png" width="400">
+        </li>
+        <li>Strawberry <br>
+          <img src="https://res.cloudinary.com/dk0z4ums3/image/upload/v1721267732/attached_image/strawberry-inilah-kandungan-nutrisi-dan-manfaatnya.jpg" width="400" height="250">
+        </li>
+        <li>Semua buah yang enak<br>
+          <img src="https://deorchids.com/wp-content/uploads/2023/05/100-Nama-Buah-Buahan.jpg" width="400">
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Data Besti</h3>
+      <table>
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>Kelas</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>My Uhuy</td>
+          <td>Mesin</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Fitria Ramadhani</td>
+          <td>Informatika</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Najwa Giar Eka Azzahra</td>
+          <td>Informatika</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Formulir Pendaftaran</h3>
+      <form>
+        <label>Nama:</label>
+        <input type="text" name="nama">
+
+        <label>Email:</label>
+        <input type="email" name="email">
+
+        <label>Password:</label>
+        <input type="password" name="password">
+
+        <input type="submit" value="Kirim">
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung audio.
+      </audio>
+    </div>
+
+    <div class="card">
+      <h3>Video YouTube</h3>
+      <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/WXl9_4biA4U"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Website Belajar HTML - Tiya (224090088)</p>
+    <p>Follow me on 🌐 Instagram | 📘 Facebook | 🐦 Twitter</p>
+  </footer>
+
+</body>
+</html>
